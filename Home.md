@@ -8,6 +8,7 @@ This is the list of guides:
 * [How to configure your site with KeepIt](https://github.com/Fastbyte01/KeepIt/wiki/How-to-configure-your-site-with-KeepIt)
 * [How to show post on home page](https://github.com/Fastbyte01/KeepIt/wiki/How-to-show-post-on-home-page)
 * [How to toggle dark light mode](https://github.com/Fastbyte01/KeepIt/wiki/How-to-toggle-dark-light-mode)
+* [How configure social links](https://github.com/Fastbyte01/KeepIt/wiki/How-configure-social-links)
 * [Customize styles for your website](https://github.com/Fastbyte01/KeepIt/wiki/Customize-styles-for-your-website)
 * [Favicons, Browserconfig, Manifest](https://github.com/Fastbyte01/KeepIt/wiki/Favicons,-Browserconfig,-Manifest)
 * [Quick suggestions](https://github.com/Fastbyte01/KeepIt/wiki/Quick-suggestions)
