@@ -1,0 +1,25 @@
+**KeepIt** support over 20 social network out-of-box.
+
+The social platforms supported are:
+
+* Github
+* Linkedin
+* Twitter 
+* Instagram
+* Facebook
+* Telegram
+* Medium
+* Gitlab
+* Youtube
+* Tumblr
+* Quora
+* Keybase
+* Pinterest
+* Reddit
+* Codepen
+* Bitbucket
+* StackOverflow
+* Weibo
+* Odnoklassniki
+* VKontakte
+* Flickr
