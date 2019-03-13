@@ -23,3 +23,10 @@ The social platforms supported are:
 * Odnoklassniki
 * VKontakte
 * Flickr
+* Xing
+* Snapchat
+* Soundcloud
+* Spotify
+* Bandcamp
+* Paypal
+* 500px
