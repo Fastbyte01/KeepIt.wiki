@@ -30,3 +30,4 @@ The social platforms supported are:
 * Bandcamp
 * Paypal
 * 500px
+* Mix
