@@ -31,3 +31,14 @@ The social platforms supported are:
 * Paypal
 * 500px
 * Mix
+* Goodreads
+* Lastfm
+* Foursquare
+* Hackernews
+* Kickstarter
+* Patreon
+* Steam
+* Twitch
+* Strava
+* Skype
+* Whatsapp
