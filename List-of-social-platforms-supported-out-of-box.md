@@ -1,4 +1,4 @@
-**KeepIt** support over 20 social network out-of-box.
+**KeepIt** support up to 42 social network out-of-box.
 
 The social platforms supported are:
 
@@ -42,3 +42,5 @@ The social platforms supported are:
 * Strava
 * Skype
 * Whatsapp
+* Zhihu
+* Douban
