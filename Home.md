@@ -10,6 +10,7 @@ This is the list of guides:
 * [How to toggle dark light mode](https://github.com/Fastbyte01/KeepIt/wiki/How-to-toggle-dark-light-mode)
 * [How configure social links](https://github.com/Fastbyte01/KeepIt/wiki/How-configure-social-links)
 * [List of social platform supported](https://github.com/Fastbyte01/KeepIt/wiki/List-of-social-platforms-supported-out-of-box)
+* [List of social sharing sites supported out of box](https://github.com/Fastbyte01/KeepIt/wiki/List-of-social-sharing-sites-supported-out-of-box)
 * [Customize styles for your website](https://github.com/Fastbyte01/KeepIt/wiki/Customize-styles-for-your-website)
 * [Favicons, Browserconfig, Manifest](https://github.com/Fastbyte01/KeepIt/wiki/Favicons,-Browserconfig,-Manifest)
 * [Quick suggestions](https://github.com/Fastbyte01/KeepIt/wiki/Quick-suggestions)
