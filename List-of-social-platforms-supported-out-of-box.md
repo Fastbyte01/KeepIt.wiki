@@ -1,4 +1,4 @@
-**KeepIt** support up to 42 social network out-of-box.
+**KeepIt** support up to 50 social network out-of-box.
 
 The social platforms supported are:
 
@@ -44,3 +44,11 @@ The social platforms supported are:
 * Whatsapp
 * Zhihu
 * Douban
+* AngelList
+* Slideshare
+* Jsfiddle 
+* Deviantart 
+* Behance 
+* Dribble 
+* Wordpress 
+* Vine
