@@ -55,3 +55,4 @@ The social platforms supported are:
 * Google Scholar
 * Research Gate
 * Mastodon
+* Thingiverse
