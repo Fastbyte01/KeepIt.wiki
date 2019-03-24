@@ -1,4 +1,4 @@
-**KeepIt** support up to 52 social network out-of-box.
+**KeepIt** support up to 53 social network out-of-box.
 
 The social platforms supported are:
 
@@ -54,3 +54,4 @@ The social platforms supported are:
 * Vine
 * Google Scholar
 * Research Gate
+* Mastodon
