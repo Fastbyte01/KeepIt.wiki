@@ -1,4 +1,4 @@
-**KeepIt** support up to 50 social network out-of-box.
+**KeepIt** support up to 52 social network out-of-box.
 
 The social platforms supported are:
 
@@ -52,3 +52,5 @@ The social platforms supported are:
 * Dribble 
 * Wordpress 
 * Vine
+* Google Scholar
+* Research Gate
